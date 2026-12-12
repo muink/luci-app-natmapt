@@ -11,6 +11,7 @@ TCP/UDP port mapping for full cone NAT
 - [x] Port update notify script
 - [x] A Record update script
 - [x] AAAA Record update script
+- [x] TXT Record update script
 - [x] SRV Record update script
 - [x] HTTPS Record update script
 - [ ] SVCB Record update script
