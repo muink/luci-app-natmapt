@@ -12,7 +12,15 @@ function read_log(sid) {
 	if (!service)
 		return { error: 'Unable to query NATMap service' };
 
-	const data = json(service.read('all'));
+	let data;
+
+	try {
+		data = json(service.read('all'));
+	} catch (e) {
+		service.close();
+		return { error: 'Unable to parse NATMap service status' };
+	}
+
 	service.close();
 
 	const instance = data?.natmap?.instances?.[sid];
