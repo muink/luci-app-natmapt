@@ -1,11 +1,17 @@
 'use strict';
-'require fs';
 'require rpc';
 'require uci';
 'require view';
 
 const conf = 'natmap';
 const natmap_instance = 'natmap';
+
+const callGetLog = rpc.declare({
+	object: 'luci.natmap',
+	method: 'get_log',
+	params: ['sid'],
+	expect: { log: '', stopped: false }
+});
 
 const callServiceList = rpc.declare({
 	object: 'service',
@@ -23,15 +29,13 @@ function getInstances() {
 	});
 }
 
-function getLog(section, instance) {
-	const pid = instance && instance.pid;
-	if (!pid)
-		return Promise.resolve(_('No logs available for this stopped instance.'));
-
-	const pattern = `natmap\\[${pid}\\]:`;
-
-	return fs.exec('/sbin/logread', ['-l', '300', '-e', pattern]).then((res) => {
-		return res.stdout || _('No log entries');
+function getLog(section) {
+	return callGetLog(section).then((res) => {
+		if (res.error)
+			return _('Unable to read logs: %s').format(res.error);
+		if (res.stopped)
+			return _('No logs available for this stopped instance.');
+		return res.log || _('No log entries');
 	}).catch((e) => {
 		return _('Unable to read logs: %s').format(e.message);
 	});
@@ -69,7 +73,7 @@ return view.extend({
 			output.textContent = _('Loading...');
 			getInstances().then((current) => {
 				instances = current;
-				getLog(section, instances[section]).then((log) => {
+				getLog(section).then((log) => {
 					output.textContent = log;
 				});
 			});
