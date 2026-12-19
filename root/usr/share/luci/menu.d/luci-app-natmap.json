@@ -3,11 +3,27 @@
 		"title": "NATMap",
 		"order": 70,
 		"action": {
-			"type": "view",
-			"path": "natmap"
+			"type": "firstchild"
 		},
 		"depends": {
-			"acl": [ "luci-app-natmap" ]
+			"acl": [ "luci-app-natmap" ],
+			"uci": { "natmap": true }
+		}
+	},
+	"admin/network/natmap/config": {
+		"title": "Configuration",
+		"order": 10,
+		"action": {
+			"type": "view",
+			"path": "natmap/config"
+		}
+	},
+	"admin/network/natmap/log": {
+		"title": "Log",
+		"order": 90,
+		"action": {
+			"type": "view",
+			"path": "natmap/log"
 		}
 	}
 }

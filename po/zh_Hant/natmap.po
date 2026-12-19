@@ -10,20 +10,24 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 4.15.1-dev\n"
 
-#: htdocs/luci-static/resources/view/natmap.js:521
+#: htdocs/luci-static/resources/view/natmap/config.js:512
 msgid "%s set 0 will rewrite client listen port"
 msgstr "%s 設為 0 將重寫用戶端監聽埠"
 
-#: htdocs/luci-static/resources/view/natmap.js:602
-#: htdocs/luci-static/resources/view/natmap.js:638
+#: htdocs/luci-static/resources/view/natmap/log.js:64
+msgid "-- Please choose --"
+msgstr "-- 請選擇 --"
+
+#: htdocs/luci-static/resources/view/natmap/config.js:590
+#: htdocs/luci-static/resources/view/natmap/config.js:622
 msgid "<code># All external tokens required</code> Field"
 msgstr "<code># All external tokens required</code> 字段"
 
-#: htdocs/luci-static/resources/view/natmap.js:644
+#: htdocs/luci-static/resources/view/natmap/config.js:627
 msgid "A Record"
 msgstr "A 記錄"
 
-#: htdocs/luci-static/resources/view/natmap.js:651
+#: htdocs/luci-static/resources/view/natmap/config.js:633
 msgid "AAAA Record"
 msgstr "AAAA 記錄"
 
@@ -31,151 +35,159 @@ msgstr "AAAA 記錄"
 msgid "Active NATMap Portmap"
 msgstr "活動的 NATMap 埠映射"
 
-#: htdocs/luci-static/resources/view/natmap.js:400
+#: htdocs/luci-static/resources/view/natmap/config.js:394
 msgid "Allocation ports randomly instead of sequentially."
 msgstr "隨機分配端口，而不是按順序分配。"
 
-#: htdocs/luci-static/resources/view/natmap.js:156
-#: htdocs/luci-static/resources/view/natmap.js:162
+#: htdocs/luci-static/resources/view/natmap/config.js:156
+#: htdocs/luci-static/resources/view/natmap/config.js:162
 msgid "Available server <a href=\"%s\" target=\"_blank\">references</a>"
 msgstr "可用的伺服器<a href=\"%s\" target=\"_blank\">參考</a>"
 
-#: htdocs/luci-static/resources/view/natmap.js:385
+#: htdocs/luci-static/resources/view/natmap/config.js:379
 msgid "Bind port"
 msgstr "綁定埠"
 
-#: htdocs/luci-static/resources/view/natmap.js:151
+#: htdocs/luci-static/resources/view/natmap/config.js:151
 msgid "Boot delay"
 msgstr "啟動延遲"
 
-#: htdocs/luci-static/resources/view/natmap.js:702
-#: htdocs/luci-static/resources/view/natmap.js:712
+#: htdocs/luci-static/resources/view/natmap/config.js:682
+#: htdocs/luci-static/resources/view/natmap/config.js:692
 msgid "Can refer to RFC8552"
 msgstr "可以參考 RFC8552"
 
-#: htdocs/luci-static/resources/view/natmap.js:271
+#: htdocs/luci-static/resources/view/natmap/config.js:270
 msgid "Check"
 msgstr "檢查"
 
-#: htdocs/luci-static/resources/view/natmap.js:270
+#: htdocs/luci-static/resources/view/natmap/config.js:269
 msgid "Check NAT Behavior"
 msgstr "檢查 NAT 行為"
 
-#: htdocs/luci-static/resources/view/natmap.js:338
+#: htdocs/luci-static/resources/view/natmap/log.js:97
+msgid "Collecting data..."
+msgstr ""
+
+#: htdocs/luci-static/resources/view/natmap/config.js:334
 msgid "Comment"
 msgstr "備註"
 
-#: htdocs/luci-static/resources/view/natmap.js:675
+#: root/usr/share/luci/menu.d/luci-app-natmap.json:14
+msgid "Configuration"
+msgstr "組態"
+
+#: htdocs/luci-static/resources/view/natmap/config.js:655
 msgid "Content"
 msgstr "內容"
 
-#: htdocs/luci-static/resources/view/natmap.js:306
-#: htdocs/luci-static/resources/view/natmap.js:784
+#: htdocs/luci-static/resources/view/natmap/config.js:308
+#: htdocs/luci-static/resources/view/natmap/config.js:762
 msgid "Custom Script"
 msgstr "自定義腳本"
 
-#: htdocs/luci-static/resources/view/natmap.js:305
-#: htdocs/luci-static/resources/view/natmap.js:624
+#: htdocs/luci-static/resources/view/natmap/config.js:307
+#: htdocs/luci-static/resources/view/natmap/config.js:608
 msgid "DDNS Scripts"
 msgstr "DDNS 腳本"
 
-#: htdocs/luci-static/resources/view/natmap.js:155
-#: htdocs/luci-static/resources/view/natmap.js:161
-#: htdocs/luci-static/resources/view/natmap.js:167
-#: htdocs/luci-static/resources/view/natmap.js:171
-#: htdocs/luci-static/resources/view/natmap.js:174
-#: htdocs/luci-static/resources/view/natmap.js:179
-#: htdocs/luci-static/resources/view/natmap.js:184
-#: htdocs/luci-static/resources/view/natmap.js:451
+#: htdocs/luci-static/resources/view/natmap/config.js:155
+#: htdocs/luci-static/resources/view/natmap/config.js:161
+#: htdocs/luci-static/resources/view/natmap/config.js:167
+#: htdocs/luci-static/resources/view/natmap/config.js:171
+#: htdocs/luci-static/resources/view/natmap/config.js:173
+#: htdocs/luci-static/resources/view/natmap/config.js:178
+#: htdocs/luci-static/resources/view/natmap/config.js:183
+#: htdocs/luci-static/resources/view/natmap/config.js:444
 msgid "Default"
 msgstr "默認"
 
-#: htdocs/luci-static/resources/view/natmap.js:152
+#: htdocs/luci-static/resources/view/natmap/config.js:152
 msgid "Delay in seconds before starting the service."
 msgstr "啟動服務前的延遲時間（秒）。"
 
-#: htdocs/luci-static/resources/view/natmap.js:619
+#: htdocs/luci-static/resources/view/natmap/config.js:604
 msgid "EnDDNS"
 msgstr "啟用DDNS"
 
-#: htdocs/luci-static/resources/view/natmap.js:583
+#: htdocs/luci-static/resources/view/natmap/config.js:572
 msgid "EnNotify"
 msgstr "啟用通知"
 
-#: htdocs/luci-static/resources/view/natmap.js:147
-#: htdocs/luci-static/resources/view/natmap.js:308
+#: htdocs/luci-static/resources/view/natmap/config.js:147
+#: htdocs/luci-static/resources/view/natmap/config.js:310
 msgid "Enable"
 msgstr "啟用"
 
-#: htdocs/luci-static/resources/view/natmap.js:292
+#: htdocs/luci-static/resources/view/natmap/config.js:294
 msgid "Expand/Collapse result"
 msgstr "展開/折疊 結果"
 
-#: htdocs/luci-static/resources/view/natmap.js:394
-#: htdocs/luci-static/resources/view/natmap.js:475
+#: htdocs/luci-static/resources/view/natmap/config.js:388
+#: htdocs/luci-static/resources/view/natmap/config.js:466
 msgid "Expecting: %s"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/natmap.js:569
+#: htdocs/luci-static/resources/view/natmap/config.js:558
 msgid "External IP"
 msgstr "外部 IP"
 
-#: htdocs/luci-static/resources/view/natmap.js:576
+#: htdocs/luci-static/resources/view/natmap/config.js:565
 msgid "External Port"
 msgstr "外部通訊埠"
 
-#: htdocs/luci-static/resources/view/natmap.js:644
-#: htdocs/luci-static/resources/view/natmap.js:651
-#: htdocs/luci-static/resources/view/natmap.js:669
-#: htdocs/luci-static/resources/view/natmap.js:696
-#: htdocs/luci-static/resources/view/natmap.js:756
+#: htdocs/luci-static/resources/view/natmap/config.js:627
+#: htdocs/luci-static/resources/view/natmap/config.js:633
+#: htdocs/luci-static/resources/view/natmap/config.js:650
+#: htdocs/luci-static/resources/view/natmap/config.js:677
+#: htdocs/luci-static/resources/view/natmap/config.js:735
 msgid "FQDN"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/natmap.js:423
+#: htdocs/luci-static/resources/view/natmap/config.js:417
 msgid "Firewall DNAT"
 msgstr "防火牆 DNAT"
 
-#: htdocs/luci-static/resources/view/natmap.js:329
-#: htdocs/luci-static/resources/view/natmap.js:450
+#: htdocs/luci-static/resources/view/natmap/config.js:327
+#: htdocs/luci-static/resources/view/natmap/config.js:443
 msgid "For TCP mode"
 msgstr "用於 TCP 模式"
 
-#: htdocs/luci-static/resources/view/natmap.js:319
+#: htdocs/luci-static/resources/view/natmap/config.js:319
 msgid "For UDP mode"
 msgstr "用於 UDP 模式"
 
-#: htdocs/luci-static/resources/view/natmap.js:303
+#: htdocs/luci-static/resources/view/natmap/config.js:305
 msgid "Forward Settings"
 msgstr "轉發設定"
 
-#: htdocs/luci-static/resources/view/natmap.js:422
+#: htdocs/luci-static/resources/view/natmap/config.js:416
 msgid "Forward method"
 msgstr "轉發方法"
 
-#: htdocs/luci-static/resources/view/natmap.js:405
+#: htdocs/luci-static/resources/view/natmap/config.js:399
 msgid "Forward mode"
 msgstr "轉發模式"
 
-#: htdocs/luci-static/resources/view/natmap.js:466
+#: htdocs/luci-static/resources/view/natmap/config.js:457
 msgid "Forward target"
 msgstr "轉發目標"
 
-#: htdocs/luci-static/resources/view/natmap.js:498
-#: htdocs/luci-static/resources/view/natmap.js:521
+#: htdocs/luci-static/resources/view/natmap/config.js:489
+#: htdocs/luci-static/resources/view/natmap/config.js:512
 msgid "Forward target port"
 msgstr "轉發目標埠"
 
-#: htdocs/luci-static/resources/view/natmap.js:459
+#: htdocs/luci-static/resources/view/natmap/config.js:451
 msgid "Forward timeout"
 msgstr "轉發逾時"
 
-#: htdocs/luci-static/resources/view/natmap.js:171
-#: htdocs/luci-static/resources/view/natmap.js:334
+#: htdocs/luci-static/resources/view/natmap/config.js:171
+#: htdocs/luci-static/resources/view/natmap/config.js:331
 msgid "Fwmark value"
 msgstr " Fwmark 值"
 
-#: htdocs/luci-static/resources/view/natmap.js:302
+#: htdocs/luci-static/resources/view/natmap/config.js:304
 msgid "General Settings"
 msgstr "一般設定"
 
@@ -183,27 +195,27 @@ msgstr "一般設定"
 msgid "Grant access to LuCI app natmap"
 msgstr "授予訪問 LuCI 應用 natmap 的權限"
 
-#: htdocs/luci-static/resources/view/natmap.js:167
+#: htdocs/luci-static/resources/view/natmap/config.js:167
 msgid "HTTP keep-alive"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/natmap.js:329
+#: htdocs/luci-static/resources/view/natmap/config.js:327
 msgid "HTTP server"
 msgstr "HTTP 伺服器"
 
-#: htdocs/luci-static/resources/view/natmap.js:743
+#: htdocs/luci-static/resources/view/natmap/config.js:722
 msgid "HTTPS Record"
 msgstr "HTTPS 記錄"
 
-#: htdocs/luci-static/resources/view/natmap.js:353
+#: htdocs/luci-static/resources/view/natmap/config.js:348
 msgid "IPv4"
 msgstr "IPv4"
 
-#: htdocs/luci-static/resources/view/natmap.js:354
+#: htdocs/luci-static/resources/view/natmap/config.js:349
 msgid "IPv6"
 msgstr "IPv6"
 
-#: htdocs/luci-static/resources/view/natmap.js:387
+#: htdocs/luci-static/resources/view/natmap/config.js:381
 msgid ""
 "If you enable <b>Notify Scripts</b>, you will be bombarded with messages"
 msgstr "如果您開啟了<b>通知腳本</b>, 將被大量訊息轟炸"
@@ -216,27 +228,36 @@ msgstr "內部位址"
 msgid "Inner Port"
 msgstr "內部埠"
 
-#: htdocs/luci-static/resources/view/natmap.js:378
+#: htdocs/luci-static/resources/view/natmap/config.js:373
 msgid "Interface"
 msgstr "介面"
 
-#: htdocs/luci-static/resources/view/natmap.js:314
+#: htdocs/luci-static/resources/view/natmap/config.js:315
 msgid "Keep-alive interval"
 msgstr "Keep-alive 間隔"
 
-#: htdocs/luci-static/resources/view/natmap.js:334
+#: root/usr/share/luci/menu.d/luci-app-natmap.json:22
+msgid "Log"
+msgstr "記錄"
+
+#: htdocs/luci-static/resources/view/natmap/log.js:58
+msgid "Logs"
+msgstr "記錄"
+
+#: htdocs/luci-static/resources/view/natmap/config.js:331
 msgid "Mark fwmark for STUN/HTTP outbound traffic"
 msgstr "為 STUN/HTTP 出站流量標記 fwmark"
 
-#: htdocs/luci-static/resources/view/natmap.js:443
+#: htdocs/luci-static/resources/view/natmap/config.js:437
 msgid "NAT loopback"
 msgstr "NAT 環回"
 
-#: htdocs/luci-static/resources/view/natmap.js:189
+#: htdocs/luci-static/resources/view/natmap/config.js:188
 msgid "NATBehavior-Test port open on"
 msgstr "NATBehavior-Test 通訊埠打開於"
 
-#: htdocs/luci-static/resources/view/natmap.js:133
+#: htdocs/luci-static/resources/view/natmap/config.js:133
+#: htdocs/luci-static/resources/view/natmap/log.js:58
 #: root/usr/share/luci/menu.d/luci-app-natmap.json:3
 msgid "NATMap"
 msgstr "NATMap"
@@ -245,24 +266,28 @@ msgstr "NATMap"
 msgid "Name"
 msgstr "名称"
 
-#: htdocs/luci-static/resources/view/natmap.js:419
-#: htdocs/luci-static/resources/view/natmap.js:495
-#: htdocs/luci-static/resources/view/natmap.js:518
+#: htdocs/luci-static/resources/view/natmap/config.js:413
+#: htdocs/luci-static/resources/view/natmap/config.js:486
+#: htdocs/luci-static/resources/view/natmap/config.js:509
 msgid "No"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/natmap.js:394
+#: htdocs/luci-static/resources/view/natmap/log.js:87
+msgid "No logs available."
+msgstr "無可用記錄。"
+
+#: htdocs/luci-static/resources/view/natmap/config.js:388
 msgid "Non-0 port"
 msgstr "非 0 埠"
 
-#: htdocs/luci-static/resources/view/natmap.js:386
+#: htdocs/luci-static/resources/view/natmap/config.js:380
 msgid ""
 "Note: After using <code>portrange</code>, the public ports will be opened in "
 "rotation</br>"
 msgstr "注意: 使用 <code>portrange</code> 後, 會輪換打開公網埠</br>"
 
-#: htdocs/luci-static/resources/view/natmap.js:304
-#: htdocs/luci-static/resources/view/natmap.js:588
+#: htdocs/luci-static/resources/view/natmap/config.js:306
+#: htdocs/luci-static/resources/view/natmap/config.js:576
 msgid "Notify Scripts"
 msgstr "通知腳本"
 
@@ -274,124 +299,136 @@ msgstr "外部位址"
 msgid "Outer Port"
 msgstr "外部通訊埠"
 
-#: htdocs/luci-static/resources/view/natmap.js:563
+#: htdocs/luci-static/resources/view/natmap/config.js:553
 msgid "Password"
 msgstr "密碼"
 
-#: htdocs/luci-static/resources/view/natmap.js:189
+#: htdocs/luci-static/resources/view/natmap/config.js:188
 msgid ""
 "Please check <a href=\"%s\"><b>Firewall Rules</b></a> to avoid port "
 "conflicts.</br>"
 msgstr "請檢查<a href=\"%s\"><b>防火牆規則</b></a>以避免埠衝突</br>"
 
-#: htdocs/luci-static/resources/view/natmap.js:459
+#: htdocs/luci-static/resources/view/natmap/log.js:84
+msgid "Please select an instance to view logs."
+msgstr "請選擇一個實例以檢視記錄。"
+
+#: htdocs/luci-static/resources/view/natmap/config.js:451
 msgid "Port forwarding session idle timeout in seconds"
 msgstr "連接埠轉發會話空閒逾時 (以秒為單位)"
 
-#: htdocs/luci-static/resources/view/natmap.js:729
-#: htdocs/luci-static/resources/view/natmap.js:777
+#: htdocs/luci-static/resources/view/natmap/config.js:708
+#: htdocs/luci-static/resources/view/natmap/config.js:755
 msgid "Priority"
 msgstr "優先權"
 
-#: htdocs/luci-static/resources/view/natmap.js:608
+#: htdocs/luci-static/resources/view/natmap/config.js:595
 msgid "Private API Domain"
 msgstr "私有 API 域名"
 
-#: htdocs/luci-static/resources/view/natmap.js:341
-#: htdocs/luci-static/resources/view/natmap.js:712
+#: htdocs/luci-static/resources/view/natmap/config.js:336
+#: htdocs/luci-static/resources/view/natmap/config.js:692
 #: htdocs/luci-static/resources/view/status/include/72_natmap.js:60
 msgid "Protocol"
 msgstr "協議"
 
-#: htdocs/luci-static/resources/view/natmap.js:399
+#: htdocs/luci-static/resources/view/natmap/config.js:393
 msgid "Randomly allocation ports"
 msgstr "隨機分配端口"
 
-#: htdocs/luci-static/resources/view/natmap.js:528
+#: htdocs/luci-static/resources/view/natmap/config.js:519
 msgid "Refresh Scripts"
 msgstr "用戶端更新腳本"
 
-#: htdocs/luci-static/resources/view/natmap.js:521
+#: htdocs/luci-static/resources/view/natmap/config.js:512
 msgid "Refresh client"
 msgstr "更新用戶端"
 
-#: htdocs/luci-static/resources/view/natmap.js:138
-#: htdocs/luci-static/resources/view/natmap.js:139
+#: htdocs/luci-static/resources/view/natmap/log.js:110
+msgid "Refresh every %s seconds."
+msgstr "每 %s 秒刷新。"
+
+#: htdocs/luci-static/resources/view/natmap/config.js:138
+#: htdocs/luci-static/resources/view/natmap/config.js:139
 msgid "Reload"
 msgstr "重新載入"
 
-#: htdocs/luci-static/resources/view/natmap.js:351
+#: htdocs/luci-static/resources/view/natmap/config.js:346
 msgid "Restrict to address family"
 msgstr "限制到位址群"
 
-#: htdocs/luci-static/resources/view/natmap.js:681
+#: htdocs/luci-static/resources/view/natmap/config.js:662
 msgid "SRV Record"
 msgstr "SRV 記錄"
 
-#: htdocs/luci-static/resources/view/natmap.js:184
-#: htdocs/luci-static/resources/view/natmap.js:319
+#: htdocs/luci-static/resources/view/natmap/config.js:183
+#: htdocs/luci-static/resources/view/natmap/config.js:319
 msgid "STUN check cycle (once every n intervals)"
 msgstr "STUN 檢查週期 (每 n 個間隔一次)"
 
-#: htdocs/luci-static/resources/view/natmap.js:324
+#: htdocs/luci-static/resources/view/natmap/config.js:323
 msgid "STUN server"
 msgstr "STUN 伺服器"
 
-#: htdocs/luci-static/resources/view/natmap.js:155
-#: htdocs/luci-static/resources/view/natmap.js:161
-#: htdocs/luci-static/resources/view/natmap.js:167
+#: htdocs/luci-static/resources/view/natmap/config.js:155
+#: htdocs/luci-static/resources/view/natmap/config.js:161
+#: htdocs/luci-static/resources/view/natmap/config.js:167
 msgid "Server"
 msgstr "伺服器"
 
-#: htdocs/luci-static/resources/view/natmap.js:702
+#: htdocs/luci-static/resources/view/natmap/config.js:682
 msgid "Service"
 msgstr "服務"
 
-#: htdocs/luci-static/resources/view/natmap.js:498
+#: htdocs/luci-static/resources/view/natmap/config.js:489
 msgid "Set 0 will follow Public port"
 msgstr "設為 0 將遵循公共埠"
 
-#: htdocs/luci-static/resources/view/natmap.js:770
+#: htdocs/luci-static/resources/view/natmap/log.js:70
+msgid "Stopped"
+msgstr "已停止"
+
+#: htdocs/luci-static/resources/view/natmap/config.js:748
 msgid "SvcParams"
 msgstr "服務參數"
 
-#: htdocs/luci-static/resources/view/natmap.js:174
-#: htdocs/luci-static/resources/view/natmap.js:713
+#: htdocs/luci-static/resources/view/natmap/config.js:173
+#: htdocs/luci-static/resources/view/natmap/config.js:693
 msgid "TCP"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/natmap.js:450
+#: htdocs/luci-static/resources/view/natmap/config.js:443
 msgid "TCP Congestion control"
 msgstr "TCP 擁塞控制"
 
-#: htdocs/luci-static/resources/view/natmap.js:155
+#: htdocs/luci-static/resources/view/natmap/config.js:155
 msgid "TCP STUN"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/natmap.js:715
+#: htdocs/luci-static/resources/view/natmap/config.js:695
 msgid "TLS"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/natmap.js:658
+#: htdocs/luci-static/resources/view/natmap/config.js:639
 msgid "TXT Record"
 msgstr "TXT 記錄"
 
-#: htdocs/luci-static/resources/view/natmap.js:722
-#: htdocs/luci-static/resources/view/natmap.js:762
+#: htdocs/luci-static/resources/view/natmap/config.js:702
+#: htdocs/luci-static/resources/view/natmap/config.js:740
 msgid "Target"
 msgstr "目標"
 
-#: htdocs/luci-static/resources/view/natmap.js:614
+#: htdocs/luci-static/resources/view/natmap/config.js:600
 msgid "Text content"
 msgstr "文本內容"
 
-#: htdocs/luci-static/resources/view/natmap.js:422
-#: htdocs/luci-static/resources/view/natmap.js:438
+#: htdocs/luci-static/resources/view/natmap/config.js:416
+#: htdocs/luci-static/resources/view/natmap/config.js:432
 msgid "The DNAT method not support under IPv6"
 msgstr "DNAT 方法不支援在 IPv6 下使用"
 
-#: htdocs/luci-static/resources/view/natmap.js:599
-#: htdocs/luci-static/resources/view/natmap.js:635
+#: htdocs/luci-static/resources/view/natmap/config.js:587
+#: htdocs/luci-static/resources/view/natmap/config.js:619
 msgid ""
 "The KEY required by the script above. See <a href=\"%s\" "
 "target=\"_blank\">%s</a> for the format of KEY required by each script. Add "
@@ -401,7 +438,7 @@ msgstr ""
 "上面腳本所需的 KEY。請參閱 <a href=\"%s\" target=\"_blank\">%s</a> 以獲得對應"
 "腳本所需的 KEY 清單。請輸入格式為 KEY=VAL 的多個 KEY 條目"
 
-#: htdocs/luci-static/resources/view/natmap.js:475
+#: htdocs/luci-static/resources/view/natmap/config.js:466
 msgid "The hostname not support under DNAT mode"
 msgstr "DNAT 模式下不支援主機名"
 
@@ -409,88 +446,93 @@ msgstr "DNAT 模式下不支援主機名"
 msgid "There are no active portmap"
 msgstr "沒有活動的通訊埠映射"
 
-#: htdocs/luci-static/resources/view/natmap.js:370
-#: htdocs/luci-static/resources/view/natmap.js:468
+#: htdocs/luci-static/resources/view/natmap/config.js:365
+#: htdocs/luci-static/resources/view/natmap/config.js:459
 msgid "This device default Lan"
 msgstr "本裝置默認 LAN"
 
-#: htdocs/luci-static/resources/view/natmap.js:371
-#: htdocs/luci-static/resources/view/natmap.js:469
+#: htdocs/luci-static/resources/view/natmap/config.js:366
+#: htdocs/luci-static/resources/view/natmap/config.js:460
 msgid "This device default Wan"
 msgstr "本裝置默認 WAN"
 
-#: htdocs/luci-static/resources/view/natmap.js:203
-#: htdocs/luci-static/resources/view/natmap.js:212
+#: htdocs/luci-static/resources/view/natmap/config.js:202
+#: htdocs/luci-static/resources/view/natmap/config.js:211
 msgid "This port is already used"
 msgstr "該埠已被使用"
 
-#: htdocs/luci-static/resources/view/natmap.js:274
+#: htdocs/luci-static/resources/view/natmap/config.js:273
 msgid ""
 "To check NAT Behavior you need to install <a href=\"%s\"><b>stuntman-client</"
 "b></a> first"
 msgstr "檢查 NAT 行為需要先安裝 <a href=\"%s\"><b>stuntman-client</b></a>"
 
-#: htdocs/luci-static/resources/view/natmap.js:598
-#: htdocs/luci-static/resources/view/natmap.js:634
+#: htdocs/luci-static/resources/view/natmap/config.js:586
+#: htdocs/luci-static/resources/view/natmap/config.js:618
 msgid "Tokens"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/natmap.js:179
-#: htdocs/luci-static/resources/view/natmap.js:184
-#: htdocs/luci-static/resources/view/natmap.js:714
+#: htdocs/luci-static/resources/view/natmap/config.js:178
+#: htdocs/luci-static/resources/view/natmap/config.js:183
+#: htdocs/luci-static/resources/view/natmap/config.js:694
 msgid "UDP"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/natmap.js:161
+#: htdocs/luci-static/resources/view/natmap/config.js:161
 msgid "UDP STUN"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/natmap.js:540
+#: htdocs/luci-static/resources/view/natmap/config.js:531
 msgid "URI Scheme"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/natmap.js:557
+#: htdocs/luci-static/resources/view/natmap/log.js:38
+#: htdocs/luci-static/resources/view/natmap/log.js:41
+msgid "Unable to read logs: %s"
+msgstr "無法讀取記錄：%s"
+
+#: htdocs/luci-static/resources/view/natmap/config.js:548
 msgid "Username"
 msgstr "用戶名"
 
-#: htdocs/luci-static/resources/view/natmap.js:424
+#: htdocs/luci-static/resources/view/natmap/config.js:418
 msgid "Via natmap"
 msgstr "經由 natmap"
 
-#: htdocs/luci-static/resources/view/natmap.js:549
+#: htdocs/luci-static/resources/view/natmap/config.js:540
 msgid "Web UI Port"
 msgstr "Web UI 通訊埠"
 
-#: htdocs/luci-static/resources/view/natmap.js:736
+#: htdocs/luci-static/resources/view/natmap/config.js:715
 msgid "Weight"
 msgstr "權重"
 
-#: htdocs/luci-static/resources/view/natmap.js:716
+#: htdocs/luci-static/resources/view/natmap/config.js:696
 msgid "WireGuard"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/natmap.js:163
+#: htdocs/luci-static/resources/view/natmap/config.js:163
 msgid ""
 "https://github.com/muink/rfc5780-stun-server/blob/master/valid_hosts_rfc5780."
 "txt"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/natmap.js:157
+#: htdocs/luci-static/resources/view/natmap/config.js:157
 msgid ""
 "https://github.com/muink/rfc5780-stun-server/blob/master/"
 "valid_hosts_rfc5780_tcp.txt"
 msgstr ""
 
-#: htdocs/luci-static/resources/view/natmap.js:174
-#: htdocs/luci-static/resources/view/natmap.js:179
+#: htdocs/luci-static/resources/view/natmap/config.js:173
+#: htdocs/luci-static/resources/view/natmap/config.js:178
 msgid "keep-alive interval (seconds)"
 msgstr "keep-alive 間隔 (秒)"
 
-#: htdocs/luci-static/resources/view/natmap.js:191
+#: htdocs/luci-static/resources/view/natmap/config.js:190
 msgid "luci check may not detect all conflicts."
 msgstr "luci 檢查可能無法檢測到所有衝突"
 
-#: htdocs/luci-static/resources/view/natmap.js:789
+#: htdocs/luci-static/resources/view/natmap/config.js:767
 msgid "⭮"
 msgstr ""
 

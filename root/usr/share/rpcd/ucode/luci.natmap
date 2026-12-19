@@ -2,7 +2,10 @@
 
 'use strict';
 
-import { readfile } from 'fs';
+import { popen, readfile } from 'fs';
+import { connect } from 'ubus';
+
+const ubus = connect();
 
 const methods = {
 	get_congestions: {
@@ -15,6 +18,33 @@ const methods = {
 				return { algorithm: split(content, ' ') };
 			else
 				return { algorithm: [] };
+		}
+	},
+
+	get_log: {
+		args: { instance: 'string' },
+		call: function(req) {
+			if (!req.args?.instance)
+				return { result: false, error: 'illegal instance ID' };
+
+			const sid = req.args.instance;
+
+			if (!match(sid, /^[a-zA-Z0-9_]+$/))
+				return { result: false, error: 'Invalid instance ID' };
+
+			let result = '';
+
+			const pid = ubus.call('service', 'list', {name: "natmap"})?.natmap?.instances[sid]?.pid;
+			if (!pid)
+				return { result: result };
+
+			const fd = popen(`logread -l 300 -e "natmap\\[${pid}\\]: "`);
+			if (fd) {
+				result = trim(fd.read('all') ?? '');
+				fd.close();
+			}
+
+			return { result: result };
 		}
 	}
 };
