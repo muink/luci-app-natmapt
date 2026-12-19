@@ -46,7 +46,7 @@ return view.extend({
 	},
 
 	render(res) {
-		const instances = res[1];
+		let instances = res[1];
 		const sections = uci.sections(conf, natmap_instance);
 		const select = E('select', { 'class': 'cbi-input-select' });
 		const output = E('pre', {
@@ -67,8 +67,11 @@ return view.extend({
 			}
 
 			output.textContent = _('Loading...');
-			getLog(section, instances[section]).then((log) => {
-				output.textContent = log;
+			getInstances().then((current) => {
+				instances = current;
+				getLog(section, instances[section]).then((log) => {
+					output.textContent = log;
+				});
 			});
 		}
 
