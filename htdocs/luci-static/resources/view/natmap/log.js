@@ -25,8 +25,10 @@ function getInstances() {
 
 function getLog(section, instance) {
 	const pid = instance && instance.pid;
-	const tag = pid ? 'natmap\\[' + pid + '\\]' : section.replace(/[.*+?^${}()|[\\]\\\\]/g, '\\$&');
-	const pattern = '(^|[[:space:]])(' + section.replace(/[.*+?^${}()|[\\]\\\\]/g, '\\$&') + '|' + tag + '):';
+	if (!pid)
+		return Promise.resolve(_('No logs available for this stopped instance.'));
+
+	const pattern = `natmap\\[${pid}\\]:`;
 
 	return fs.exec('/sbin/logread', ['-l', '300', '-e', pattern]).then((res) => {
 		return res.stdout || _('No log entries');
