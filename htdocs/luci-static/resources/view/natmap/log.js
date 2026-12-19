@@ -63,6 +63,9 @@ return view.extend({
 		o = s.option(form.ListValue, '_instance');
 		o.value('', _('-- Please choose --'));
 		uci.sections(conf, natmap_instance).forEach((cfg) => {
+			if (cfg.enable != 1)
+				return;
+
 			const section_id = cfg['.name'];
 			const comment = cfg.comment || section_id;
 
