@@ -9,5 +9,16 @@
 		"depends": {
 			"acl": [ "luci-app-natmap" ]
 		}
+	},
+	"admin/network/natmap/log": {
+		"title": "Log",
+		"order": 90,
+		"action": {
+			"type": "view",
+			"path": "natmap/log"
+		},
+		"depends": {
+			"acl": [ "luci-app-natmap" ]
+		}
 	}
 }

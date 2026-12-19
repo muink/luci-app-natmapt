@@ -113,7 +113,7 @@ return view.extend({
 		L.resolveDefault(fs.list(etc_path + '/ddns'), []),
 		callGetCongestions().then((res) => { return res.algorithm }),
 		uci.load('firewall'),
-		uci.load('natmap')
+		uci.load(conf)
 	]);
 	},
 
@@ -130,7 +130,7 @@ return view.extend({
 
 		let m, s, o;
 
-		m = new form.Map('natmap', _('NATMap'));
+		m = new form.Map(conf, _('NATMap'));
 
 		s = m.section(form.TypedSection, 'global');
 		s.anonymous = true;
@@ -295,7 +295,7 @@ return view.extend({
 			}
 		};
 
-		s = m.section(form.GridSection, 'natmap');
+		s = m.section(form.GridSection, natmap_instance);
 		s.sortable  = true;
 		s.addremove = true;
 		s.anonymous = true;

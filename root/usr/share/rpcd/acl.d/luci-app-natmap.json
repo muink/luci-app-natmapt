@@ -10,7 +10,8 @@
 				"/var/run/natmap/*": [ "read" ],
 				"/tmp/run/natmap/*": [ "read" ],
 				"/tmp/natmap-natBehavior": [ "read" ],
-				"/usr/libexec/natmap/natcheck.sh": [ "exec" ]
+				"/usr/libexec/natmap/natcheck.sh": [ "exec" ],
+				"/sbin/logread": [ "exec" ]
 			},
 			"ubus": {
 				"service": [ "list" ],
