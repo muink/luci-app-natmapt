@@ -10,7 +10,7 @@ const callGetLog = rpc.declare({
 	object: 'luci.natmap',
 	method: 'get_log',
 	params: ['sid'],
-	expect: { log: '', stopped: false }
+	expect: { log: '', stopped: false, error: '' }
 });
 
 const callServiceList = rpc.declare({
