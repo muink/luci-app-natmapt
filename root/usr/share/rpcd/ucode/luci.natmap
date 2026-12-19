@@ -2,7 +2,36 @@
 
 'use strict';
 
-import { readfile } from 'fs';
+import { popen } from 'fs';
+
+function read_log(sid) {
+	if (!match(sid, /^[a-zA-Z0-9_]+$/))
+		return { error: 'Invalid instance ID' };
+
+	const service = popen(['ubus', 'call', 'service', 'list', '{"name":"natmap"}']);
+	if (!service)
+		return { error: 'Unable to query NATMap service' };
+
+	const data = json(service.read('all'));
+	service.close();
+
+	const instance = data?.natmap?.instances?.[sid];
+	const pid = instance?.pid;
+	if (!pid)
+		return { log: '', stopped: true };
+
+	const log = popen(['logread', '-l', '300', '-e', sprintf('natmap\\[%d\\]:', pid)]);
+	if (!log)
+		return { error: 'Unable to read system log' };
+
+	const output = log.read('all') ?? '';
+	const status = log.close();
+
+	if (status != 0)
+		return { error: 'logread failed' };
+
+	return { log: output, stopped: false };
+}
 
 const methods = {
 	get_congestions: {
@@ -15,6 +44,13 @@ const methods = {
 				return { algorithm: split(content, ' ') };
 			else
 				return { algorithm: [] };
+		}
+	},
+
+	get_log: {
+		args: { sid: 'string' },
+		call: function(request) {
+			return read_log(request.args.sid);
 		}
 	}
 };
