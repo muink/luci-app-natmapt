@@ -254,7 +254,7 @@ msgstr "NAT 環回"
 
 #: htdocs/luci-static/resources/view/natmap/config.js:188
 msgid "NATBehavior-Test port open on"
-msgstr "NATBehavior-Test 通訊埠打開於"
+msgstr "NATBehavior-Test 通訊埠開放於"
 
 #: htdocs/luci-static/resources/view/natmap/config.js:133
 #: htdocs/luci-static/resources/view/natmap/log.js:58
